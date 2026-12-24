@@ -1,0 +1,26 @@
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Secrets and private notes: never commit
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+
+# Java / Maven
+target/
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
