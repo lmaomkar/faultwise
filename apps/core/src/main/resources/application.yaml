@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: faultwise-core
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  port: ${CORE_PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
